@@ -1,10 +1,102 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Beer Progress Dashboard</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10k Beer Goal Dashboard</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- ApexCharts CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
 </head>
-<body>
-    <h1>Collective Goal: 10,000 Beers</h1>
-    <p>Dashboard loading...</p>
+<body class="bg-slate-900 text-slate-100 min-h-screen p-6 font-sans">
+
+  <div class="max-w-7xl mx-auto space-y-6">
+    
+    <!-- Top Nav / Header -->
+    <header class="flex justify-between items-center bg-slate-800 p-6 rounded-2xl border border-slate-700 shadow-xl">
+      <div>
+        <h1 class="text-3xl font-extrabold tracking-tight text-amber-400">🍺 10,000 Beer Challenge</h1>
+        <p class="text-slate-400 text-sm mt-1">Group Progress Analytics & Leaderboard</p>
+      </div>
+      <div class="text-right">
+        <span class="text-4xl font-black text-white">3,420</span>
+        <span class="text-slate-400 font-bold">/ 10,000</span>
+        <p class="text-xs text-amber-400 mt-1">34.2% Completed</p>
+      </div>
+    </header>
+
+    <!-- Main Grid Layout -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      
+      <!-- Leaderboard Column -->
+      <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 shadow-xl space-y-4">
+        <h2 class="text-xl font-bold border-b border-slate-700 pb-3 text-slate-200">Leaderboard</h2>
+        <p class="text-xs text-slate-400">Click a member to highlight their history on the chart.</p>
+        
+        <div id="leaderboard" class="space-y-3">
+          <!-- Leaderboard item template -->
+          <div onclick="togglePerson('Alex')" class="flex justify-between items-center p-3 rounded-xl bg-slate-700/50 hover:bg-amber-500/20 border border-slate-600 hover:border-amber-500/50 cursor-pointer transition">
+            <span class="font-semibold text-slate-200">🥇 Alex</span>
+            <span class="font-extrabold text-amber-400">1,240</span>
+          </div>
+          <div onclick="togglePerson('Sam')" class="flex justify-between items-center p-3 rounded-xl bg-slate-700/50 hover:bg-amber-500/20 border border-slate-600 hover:border-amber-500/50 cursor-pointer transition">
+            <span class="font-semibold text-slate-200">🥈 Sam</span>
+            <span class="font-extrabold text-amber-400">1,110</span>
+          </div>
+          <div onclick="togglePerson('Jordan')" class="flex justify-between items-center p-3 rounded-xl bg-slate-700/50 hover:bg-amber-500/20 border border-slate-600 hover:border-amber-500/50 cursor-pointer transition">
+            <span class="font-semibold text-slate-200">🥉 Jordan</span>
+            <span class="font-extrabold text-amber-400">1,070</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Chart Column (Stock Style Time-Range Selector) -->
+      <div class="lg:col-span-2 bg-slate-800 p-6 rounded-2xl border border-slate-700 shadow-xl space-y-4">
+        <div class="flex justify-between items-center">
+          <h2 class="text-xl font-bold text-slate-200">Consumption Timeline</h2>
+        </div>
+        
+        <!-- Interactive Chart Placeholder -->
+        <div id="timeline-chart" class="w-full h-80"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    // Example interactive timeline with stock-style range selection
+    const options = {
+      series: [
+        { name: 'Alex', data: [[1735689600000, 5], [1735776000000, 12], [1735862400000, 18], [1735948800000, 25]] },
+        { name: 'Sam', data: [[1735689600000, 3], [1735776000000, 8], [1735862400000, 15], [1735948800000, 22]] },
+        { name: 'Jordan', data: [[1735689600000, 2], [1735776000000, 6], [1735862400000, 10], [1735948800000, 19]] }
+      ],
+      chart: {
+        type: 'area',
+        height: 320,
+        foreColor: '#94a3b8',
+        toolbar: {
+          autoSelected: 'zoom',
+          tools: { download: false, selection: true, zoom: true, zoomin: true, zoomout: true, pan: true }
+        }
+      },
+      colors: ['#f59e0b', '#3b82f6', '#10b981'],
+      dataLabels: { enabled: false },
+      stroke: { curve: 'smooth', width: 2 },
+      xaxis: {
+        type: 'datetime',
+        labels: { datetimeUTC: false }
+      },
+      theme: { mode: 'dark' }
+    };
+
+    const chart = new ApexCharts(document.querySelector("#timeline-chart"), options);
+    chart.render();
+
+    function togglePerson(name) {
+      chart.toggleSeries(name);
+    }
+  </script>
 </body>
 </html>
