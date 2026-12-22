@@ -1,31 +1,31 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T19:09:40+00:00",
-  "source_file": "chat2.txt",
+  "generated_at": "2026-12-22T19:17:42+00:00",
+  "source_file": "chat.txt",
   "target": 10000,
   "summary": {
-    "total_submissions": 536,
-    "valid_submissions": 535,
+    "total_submissions": 538,
+    "valid_submissions": 537,
     "review_count": 1,
-    "remaining": 9464,
-    "progress": 0.0536,
-    "overall_daily_rate": 4.378827422361347,
-    "overall_weekly_rate": 30.65179195652943,
-    "rolling_7_day_rate": 0.5714285714285714,
+    "remaining": 9462,
+    "progress": 0.0538,
+    "overall_daily_rate": 4.3932318265465815,
+    "overall_weekly_rate": 30.75262278582607,
+    "rolling_7_day_rate": 0.8571428571428571,
     "first_submission": "2026-08-22T08:08:02",
-    "last_submission": "2026-12-22T17:54:24",
+    "last_submission": "2026-12-22T19:12:01",
     "peak_day": {
       "date": "2026-08-22",
       "beers": 44
     },
-    "projected_completion": "2032-11-22",
+    "projected_completion": "2032-11-14",
     "latest_reported_total": 9500
   },
   "audit": {
-    "chat_messages_parsed": 579,
-    "image_submissions_detected_this_export": 536,
-    "new_records_added_this_export": 536,
-    "reported_total_unique_values": 504,
+    "chat_messages_parsed": 581,
+    "image_submissions_detected_this_export": 538,
+    "new_records_added_this_export": 538,
+    "reported_total_unique_values": 506,
     "reported_total_duplicate_records": 61,
     "missing_reported_numbers": [
       4,
@@ -58,8 +58,6 @@
       476,
       500,
       512,
-      533,
-      534,
       535,
       536,
       537,
@@ -9030,47 +9028,47 @@
     {
       "name": "Billy",
       "beers": 156,
-      "share": 0.291044776119403
+      "share": 0.2899628252788104
     },
     {
       "name": "Josh",
       "beers": 125,
-      "share": 0.2332089552238806
+      "share": 0.23234200743494424
     },
     {
       "name": "Joe",
-      "beers": 99,
-      "share": 0.18470149253731344
+      "beers": 100,
+      "share": 0.18587360594795538
     },
     {
       "name": "Charlie",
       "beers": 70,
-      "share": 0.13059701492537312
+      "share": 0.13011152416356878
     },
     {
       "name": "Tom",
-      "beers": 46,
-      "share": 0.08582089552238806
+      "beers": 47,
+      "share": 0.08736059479553904
     },
     {
       "name": "Sam",
       "beers": 25,
-      "share": 0.04664179104477612
+      "share": 0.046468401486988845
     },
     {
       "name": "Seb",
       "beers": 8,
-      "share": 0.014925373134328358
+      "share": 0.01486988847583643
     },
     {
       "name": "Kareem",
       "beers": 5,
-      "share": 0.009328358208955223
+      "share": 0.00929368029739777
     },
     {
       "name": "Jamie",
       "beers": 2,
-      "share": 0.0037313432835820895
+      "share": 0.0037174721189591076
     }
   ],
   "daily": [
@@ -9376,7 +9374,7 @@
     },
     {
       "date": "2026-12-22",
-      "beers": 1
+      "beers": 3
     }
   ],
   "cumulative": [
@@ -9757,8 +9755,8 @@
     },
     {
       "date": "2026-12-22",
-      "daily": 1,
-      "cumulative": 536
+      "daily": 3,
+      "cumulative": 538
     }
   ],
   "weekly": [
@@ -9836,7 +9834,7 @@
     },
     {
       "week_start": "2026-12-21",
-      "beers": 1
+      "beers": 3
     }
   ],
   "weekday": [
@@ -9846,7 +9844,7 @@
     },
     {
       "day": "Tuesday",
-      "beers": 43
+      "beers": 45
     },
     {
       "day": "Wednesday",
@@ -9948,7 +9946,7 @@
     },
     {
       "hour": 19,
-      "beers": 51
+      "beers": 53
     },
     {
       "hour": 20,
@@ -10020,10 +10018,10 @@
     },
     {
       "id": 4,
-      "message_key": "3f407531e1819fc6d0e39e96df88bc6eb3e188b1019d32e91292dc5a644cda34",
-      "timestamp": "2026-08-22T08:42:09",
+      "message_key": "9e9734b04f83f3983777cbc9aef4682160e168b0f0c5e12627df983f6bc64017",
+      "timestamp": "2026-08-22T08:42:08",
       "date": "2026-08-22",
-      "time": "08:42:09",
+      "time": "08:42:08",
       "sender": "Charlie",
       "reported_total": null,
       "number_source": null,
@@ -10033,7 +10031,7 @@
       "flags": [
         "No running-total number associated with photo"
       ],
-      "raw_message": "[22/08/2026, 08:42:09] Charlie: image omitted",
+      "raw_message": "[22/08/2026, 08:42:08] Charlie: image omitted",
       "display_name": "Charlie"
     },
     {
@@ -10214,10 +10212,10 @@
     },
     {
       "id": 16,
-      "message_key": "7ec035c86566b82286f24df7209e0233ab8ac44a0bc7f59a19ceeda1d2f57ceb",
-      "timestamp": "2026-08-22T11:40:25",
+      "message_key": "469824a2f3cebdceb412dd17431e1a19606ae49716aa3d5510759409398a98e2",
+      "timestamp": "2026-08-22T11:40:24",
       "date": "2026-08-22",
-      "time": "11:40:25",
+      "time": "11:40:24",
       "sender": "Charlie",
       "reported_total": 16,
       "number_source": "same_message",
@@ -10225,7 +10223,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[22/08/2026, 11:40:25] Charlie: 16 image omitted",
+      "raw_message": "[22/08/2026, 11:40:24] Charlie: 16 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -10456,10 +10454,10 @@
     },
     {
       "id": 31,
-      "message_key": "4092a9433484d4ee6583de76d5ede91a37024819f92428218246e52df214c147",
-      "timestamp": "2026-08-22T16:58:37",
+      "message_key": "878aa1fba59dfe5c023eb36e6a55c9024ceb750722344379df66e524250acfd6",
+      "timestamp": "2026-08-22T16:58:36",
       "date": "2026-08-22",
-      "time": "16:58:37",
+      "time": "16:58:36",
       "sender": "Charlie",
       "reported_total": 31,
       "number_source": "same_message",
@@ -10467,7 +10465,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[22/08/2026, 16:58:37] Charlie: 31 image omitted",
+      "raw_message": "[22/08/2026, 16:58:36] Charlie: 31 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -11160,10 +11158,10 @@
     },
     {
       "id": 75,
-      "message_key": "38543365f81a4206d643e937406d990502c6dbfc44d91f36c689a6a6c277ac5b",
-      "timestamp": "2026-08-29T14:52:29",
+      "message_key": "72f08663fdbd0fb450b86945481e0dbb6168f9c733d3560b51dd8576161e87c5",
+      "timestamp": "2026-08-29T14:52:28",
       "date": "2026-08-29",
-      "time": "14:52:29",
+      "time": "14:52:28",
       "sender": "Charlie",
       "reported_total": 74,
       "number_source": "same_message",
@@ -11171,7 +11169,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[29/08/2026, 14:52:29] Charlie: 74 image omitted",
+      "raw_message": "[29/08/2026, 14:52:28] Charlie: 74 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -11272,10 +11270,10 @@
     },
     {
       "id": 82,
-      "message_key": "ea7b5e9422dd6b708debdb03c65a596a8527dea8f1c300057aacb82cd3a91553",
-      "timestamp": "2026-08-29T18:57:16",
+      "message_key": "e48b56958fee318ba68569de3a8d90d1b960ee0e5c0404f7de420859527ab16c",
+      "timestamp": "2026-08-29T18:57:15",
       "date": "2026-08-29",
-      "time": "18:57:16",
+      "time": "18:57:15",
       "sender": "Charlie",
       "reported_total": 80,
       "number_source": "same_message",
@@ -11283,7 +11281,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[29/08/2026, 18:57:16] Charlie: 80 image omitted",
+      "raw_message": "[29/08/2026, 18:57:15] Charlie: 80 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -11464,10 +11462,10 @@
     },
     {
       "id": 94,
-      "message_key": "39c28c2593cc45debc51735a47d202a30341ef0ec1e8af37eafbe83adf0c2ecd",
-      "timestamp": "2026-08-30T17:02:53",
+      "message_key": "9de69a21178c83ddd86ae905eba1427342a1f9098a801134c1225cb5c944daf3",
+      "timestamp": "2026-08-30T17:02:52",
       "date": "2026-08-30",
-      "time": "17:02:53",
+      "time": "17:02:52",
       "sender": "Charlie",
       "reported_total": 92,
       "number_source": "same_message",
@@ -11475,7 +11473,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[30/08/2026, 17:02:53] Charlie: 92 image omitted",
+      "raw_message": "[30/08/2026, 17:02:52] Charlie: 92 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -12712,10 +12710,10 @@
     },
     {
       "id": 172,
-      "message_key": "9a851d25e97e5b3ff4c3255764e0161d261e21d1fad1b9897c0a0811f62d36db",
-      "timestamp": "2026-09-12T19:51:10",
+      "message_key": "ade043a25759d3c9914cf7e436180a4be9df0a0f6f910c8e88128ab3ed16133a",
+      "timestamp": "2026-09-12T19:51:09",
       "date": "2026-09-12",
-      "time": "19:51:10",
+      "time": "19:51:09",
       "sender": "Charlie",
       "reported_total": 172,
       "number_source": "same_message",
@@ -12723,7 +12721,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[12/09/2026, 19:51:10] Charlie: 172 image omitted",
+      "raw_message": "[12/09/2026, 19:51:09] Charlie: 172 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -12776,10 +12774,10 @@
     },
     {
       "id": 176,
-      "message_key": "c8a8d2e26cfa2c5335aad57410bec254365f6e54d23ed11841ba49ffc6f97c57",
-      "timestamp": "2026-09-14T13:00:36",
+      "message_key": "fe69ee92518230ed8cd8767f76cfb2f85c90589676a52c9dc263f88af4b79b20",
+      "timestamp": "2026-09-14T13:00:35",
       "date": "2026-09-14",
-      "time": "13:00:36",
+      "time": "13:00:35",
       "sender": "Charlie",
       "reported_total": 176,
       "number_source": "same_message",
@@ -12787,7 +12785,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[14/09/2026, 13:00:36] Charlie: 176 image omitted",
+      "raw_message": "[14/09/2026, 13:00:35] Charlie: 176 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -12808,10 +12806,10 @@
     },
     {
       "id": 178,
-      "message_key": "11c8abc0baa06c0cd93fb81b6de99080da3189f46f7be946847459acb8527827",
-      "timestamp": "2026-09-16T12:57:37",
+      "message_key": "4b8e83436f5afdcadc3b2a5604ed9902080b882e8fa51b920507561aa16a64f5",
+      "timestamp": "2026-09-16T12:57:36",
       "date": "2026-09-16",
-      "time": "12:57:37",
+      "time": "12:57:36",
       "sender": "Charlie",
       "reported_total": 178,
       "number_source": "same_message",
@@ -12819,15 +12817,15 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[16/09/2026, 12:57:37] Charlie: 178 image omitted",
+      "raw_message": "[16/09/2026, 12:57:36] Charlie: 178 image omitted",
       "display_name": "Charlie"
     },
     {
       "id": 179,
-      "message_key": "c5a0bb9a209c5ada268969b4ffcebf2aed26fff9c125f670cffb1f0e711190e7",
-      "timestamp": "2026-09-16T13:28:16",
+      "message_key": "aea5a02371e8431f3fc79847067ff1c412a454a474353f0ce7bac73677d57029",
+      "timestamp": "2026-09-16T13:28:15",
       "date": "2026-09-16",
-      "time": "13:28:16",
+      "time": "13:28:15",
       "sender": "Charlie",
       "reported_total": 179,
       "number_source": "same_message",
@@ -12835,7 +12833,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[16/09/2026, 13:28:16] Charlie: 179 image omitted",
+      "raw_message": "[16/09/2026, 13:28:15] Charlie: 179 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -12968,10 +12966,10 @@
     },
     {
       "id": 188,
-      "message_key": "72c35ef75b4ca27bdeb5645b227d5ad32255aaa934ee469bcebdfee3187f7908",
-      "timestamp": "2026-09-18T16:51:55",
+      "message_key": "09e3752f2b59b7d266bf50a60f30757bdc9eb99ddbe72ff607df3e82a97a70b3",
+      "timestamp": "2026-09-18T16:51:54",
       "date": "2026-09-18",
-      "time": "16:51:55",
+      "time": "16:51:54",
       "sender": "Charlie",
       "reported_total": 188,
       "number_source": "same_message",
@@ -12979,7 +12977,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[18/09/2026, 16:51:55] Charlie: 188 image omitted",
+      "raw_message": "[18/09/2026, 16:51:54] Charlie: 188 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -13016,10 +13014,10 @@
     },
     {
       "id": 191,
-      "message_key": "118e5c3ed5918c3099d3cd1ba1d0bbc64576654741b98f5957a6d6c97719e789",
-      "timestamp": "2026-09-18T19:28:29",
+      "message_key": "b1c3eb483aab251fb2105ac3d2b2c1540c8876ff12143dbc82ab09fc2ed74074",
+      "timestamp": "2026-09-18T19:28:28",
       "date": "2026-09-18",
-      "time": "19:28:29",
+      "time": "19:28:28",
       "sender": "Charlie",
       "reported_total": 191,
       "number_source": "same_message",
@@ -13027,15 +13025,15 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[18/09/2026, 19:28:29] Charlie: 191 image omitted",
+      "raw_message": "[18/09/2026, 19:28:28] Charlie: 191 image omitted",
       "display_name": "Charlie"
     },
     {
       "id": 192,
-      "message_key": "7a634d48a5fe814a1f92594d33f6654fef4effdeaa7abe1f1522c59685263c76",
-      "timestamp": "2026-09-18T20:03:56",
+      "message_key": "bf6ba28b492b9896486c1baff8b60053370ea4b4047c840890b63828f395a8aa",
+      "timestamp": "2026-09-18T20:03:55",
       "date": "2026-09-18",
-      "time": "20:03:56",
+      "time": "20:03:55",
       "sender": "Charlie",
       "reported_total": 192,
       "number_source": "same_message",
@@ -13043,7 +13041,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[18/09/2026, 20:03:56] Charlie: 192 image omitted",
+      "raw_message": "[18/09/2026, 20:03:55] Charlie: 192 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -13160,10 +13158,10 @@
     },
     {
       "id": 200,
-      "message_key": "04226fb14ee670c2b50453e63b8c3fad6de491679d8ed059fc02fe7b01fe7a89",
-      "timestamp": "2026-09-20T15:29:59",
+      "message_key": "0e0a9a5fc4b0c88e3880a61b8f98650d28c0825d3bb29cd697bdabe0e9d2ce36",
+      "timestamp": "2026-09-20T15:29:58",
       "date": "2026-09-20",
-      "time": "15:29:59",
+      "time": "15:29:58",
       "sender": "Charlie",
       "reported_total": 200,
       "number_source": "same_message",
@@ -13171,15 +13169,15 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[20/09/2026, 15:29:59] Charlie: 200 image omitted",
+      "raw_message": "[20/09/2026, 15:29:58] Charlie: 200 image omitted",
       "display_name": "Charlie"
     },
     {
       "id": 201,
-      "message_key": "23fb874f2621a5b789f77c09e4417a4f275de5e5d20675e449fc4afa4e3aa42f",
-      "timestamp": "2026-09-20T16:21:25",
+      "message_key": "055b36732783487cf2b6b66c9f106455fd49303100079525c38ef14a7b4ad7dd",
+      "timestamp": "2026-09-20T16:21:24",
       "date": "2026-09-20",
-      "time": "16:21:25",
+      "time": "16:21:24",
       "sender": "Charlie",
       "reported_total": 201,
       "number_source": "same_message",
@@ -13187,7 +13185,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[20/09/2026, 16:21:25] Charlie: 201 image omitted",
+      "raw_message": "[20/09/2026, 16:21:24] Charlie: 201 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -13240,10 +13238,10 @@
     },
     {
       "id": 205,
-      "message_key": "96eb3941d4b88bd0703d7c0f085818cae1fe7b54979470070f2ef937bbefa9e7",
-      "timestamp": "2026-09-22T14:04:03",
+      "message_key": "45431cbccf5e65d3862ca2bbc0f44d8606257802feeeb3e92f6770cd0b197c4f",
+      "timestamp": "2026-09-22T14:04:02",
       "date": "2026-09-22",
-      "time": "14:04:03",
+      "time": "14:04:02",
       "sender": "Charlie",
       "reported_total": 205,
       "number_source": "same_message",
@@ -13251,7 +13249,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[22/09/2026, 14:04:03] Charlie: 205 image omitted",
+      "raw_message": "[22/09/2026, 14:04:02] Charlie: 205 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -13672,10 +13670,10 @@
     },
     {
       "id": 232,
-      "message_key": "e781ad88e0b69f6b30a02182a691940e016ba7cb40488cbd11b9e4510777de2b",
-      "timestamp": "2026-09-26T17:38:27",
+      "message_key": "a911666c6502a52d3ab719ceebccc13a09297256b75db36ef777b6478bd15e6f",
+      "timestamp": "2026-09-26T17:38:26",
       "date": "2026-09-26",
-      "time": "17:38:27",
+      "time": "17:38:26",
       "sender": "Charlie",
       "reported_total": 233,
       "number_source": "same_message",
@@ -13683,7 +13681,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[26/09/2026, 17:38:27] Charlie: 233 image omitted",
+      "raw_message": "[26/09/2026, 17:38:26] Charlie: 233 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -13720,10 +13718,10 @@
     },
     {
       "id": 235,
-      "message_key": "ec1cf12bb30b42d2067752f5e4256e0fe93667f03fb4acead3753ba85d04e3a5",
-      "timestamp": "2026-09-26T18:23:23",
+      "message_key": "526e39cf51c0087eb7ebc6acf8178c41af8d90b6c8b18c76f84369bc8e64a9a7",
+      "timestamp": "2026-09-26T18:23:22",
       "date": "2026-09-26",
-      "time": "18:23:23",
+      "time": "18:23:22",
       "sender": "Charlie",
       "reported_total": 235,
       "number_source": "same_message",
@@ -13731,7 +13729,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[26/09/2026, 18:23:23] Charlie: 235 image omitted",
+      "raw_message": "[26/09/2026, 18:23:22] Charlie: 235 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -13880,10 +13878,10 @@
     },
     {
       "id": 245,
-      "message_key": "b3ce92fa3279c3756d3b2dccc8278518d51baeb799af2d350ca08000ce477506",
-      "timestamp": "2026-09-26T20:36:36",
+      "message_key": "7d494ec3500acc4506e022d7439175c337b48060da224c58e447aec30bdecf29",
+      "timestamp": "2026-09-26T20:36:35",
       "date": "2026-09-26",
-      "time": "20:36:36",
+      "time": "20:36:35",
       "sender": "Charlie",
       "reported_total": 245,
       "number_source": "same_message",
@@ -13891,7 +13889,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[26/09/2026, 20:36:36] Charlie: 245 image omitted",
+      "raw_message": "[26/09/2026, 20:36:35] Charlie: 245 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -15800,10 +15798,10 @@
     },
     {
       "id": 365,
-      "message_key": "82ceaaf2e0c39ef03341079ebead0231f9b0a34bb1eea815814881455030dea8",
-      "timestamp": "2026-10-31T12:03:15",
+      "message_key": "61fd235817bed4d6e532cbc33832851e367c3c9ca58726b9e21944cfb3335748",
+      "timestamp": "2026-10-31T12:03:14",
       "date": "2026-10-31",
-      "time": "12:03:15",
+      "time": "12:03:14",
       "sender": "Charlie",
       "reported_total": 375,
       "number_source": "same_message",
@@ -15811,7 +15809,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[31/10/2026, 12:03:15] Charlie: 375 image omitted",
+      "raw_message": "[31/10/2026, 12:03:14] Charlie: 375 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -15896,10 +15894,10 @@
     },
     {
       "id": 371,
-      "message_key": "ab0e828526b09e1a67ac46d38df6032a0cc338aa64848c9bf48f9a03dad44408",
-      "timestamp": "2026-10-31T13:53:55",
+      "message_key": "e3a277393b1cf0c051ccbc076ec5ef8a2bb07764c35e0892e3122da532691dd4",
+      "timestamp": "2026-10-31T13:53:54",
       "date": "2026-10-31",
-      "time": "13:53:55",
+      "time": "13:53:54",
       "sender": "Charlie",
       "reported_total": 383,
       "number_source": "same_message",
@@ -15907,7 +15905,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[31/10/2026, 13:53:55] Charlie: 383 image omitted",
+      "raw_message": "[31/10/2026, 13:53:54] Charlie: 383 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -16024,10 +16022,10 @@
     },
     {
       "id": 379,
-      "message_key": "586d9cf4df261c434a6d7e85cc4a6515df3109b8a662dd1354952132cffc2927",
-      "timestamp": "2026-10-31T20:41:46",
+      "message_key": "015da5b92f091f60cf9f26c3a50731339ac4e91837ed841a3c95bb9223d32a34",
+      "timestamp": "2026-10-31T20:41:45",
       "date": "2026-10-31",
-      "time": "20:41:46",
+      "time": "20:41:45",
       "sender": "Charlie",
       "reported_total": 387,
       "number_source": "same_message",
@@ -16035,7 +16033,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[31/10/2026, 20:41:46] Charlie: 387 image omitted",
+      "raw_message": "[31/10/2026, 20:41:45] Charlie: 387 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -18376,10 +18374,10 @@
     },
     {
       "id": 526,
-      "message_key": "852d561fb98d84284e7ed4beb2968c458e0a544803af585dc29f0c1723e3706d",
-      "timestamp": "2026-12-12T21:46:19",
+      "message_key": "4abe99e595d3afb789d393ac95dd28c0717f9c7ef10f4bf13caada98ac7d7c9a",
+      "timestamp": "2026-12-12T21:46:18",
       "date": "2026-12-12",
-      "time": "21:46:19",
+      "time": "21:46:18",
       "sender": "Charlie",
       "reported_total": 522,
       "number_source": "same_message",
@@ -18387,7 +18385,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[12/12/2026, 21:46:19] Charlie: 522 image omitted",
+      "raw_message": "[12/12/2026, 21:46:18] Charlie: 522 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -18440,10 +18438,10 @@
     },
     {
       "id": 530,
-      "message_key": "890c3777b9abaa514cb40d22155b70443ba888b3506c2bb02af0e07a9c6cc714",
-      "timestamp": "2026-12-12T23:29:05",
+      "message_key": "537432009d4553cc9b30c0d8a6e6fd05eb9f6ccafc3e5e60cefce124c3cbc67b",
+      "timestamp": "2026-12-12T23:29:04",
       "date": "2026-12-12",
-      "time": "23:29:05",
+      "time": "23:29:04",
       "sender": "Charlie",
       "reported_total": 526,
       "number_source": "same_message",
@@ -18451,7 +18449,7 @@
       "photo_present_in_export": true,
       "status": "valid",
       "flags": [],
-      "raw_message": "[12/12/2026, 23:29:05] Charlie: 526 image omitted",
+      "raw_message": "[12/12/2026, 23:29:04] Charlie: 526 image omitted",
       "display_name": "Charlie"
     },
     {
@@ -18549,6 +18547,38 @@
       "flags": [],
       "raw_message": "[22/12/2026, 17:54:24] Charlie: 532 image omitted",
       "display_name": "Charlie"
+    },
+    {
+      "id": 537,
+      "message_key": "4617b4ff5586b47b1983618e1716c48b35b7dd78355a67d57667e83881194302",
+      "timestamp": "2026-12-22T19:11:29",
+      "date": "2026-12-22",
+      "time": "19:11:29",
+      "sender": "Joe Eamse",
+      "reported_total": 533,
+      "number_source": "same_message",
+      "paired_message_key": null,
+      "photo_present_in_export": true,
+      "status": "valid",
+      "flags": [],
+      "raw_message": "[22/12/2026, 19:11:29] Joe Eamse: 533 image omitted",
+      "display_name": "Joe"
+    },
+    {
+      "id": 538,
+      "message_key": "8b0eb67c6d4dc4d01b6d3c3c2ae2331206bad32ce7dfc9be8754928eb44db5d9",
+      "timestamp": "2026-12-22T19:12:01",
+      "date": "2026-12-22",
+      "time": "19:12:01",
+      "sender": "Tom Hanson",
+      "reported_total": 534,
+      "number_source": "same_message",
+      "paired_message_key": null,
+      "photo_present_in_export": true,
+      "status": "valid",
+      "flags": [],
+      "raw_message": "[22/12/2026, 19:12:01] Tom Hanson: 534 image omitted",
+      "display_name": "Tom"
     }
   ]
 }
