@@ -1,5 +1,6 @@
 __pycache__/
 *.pyc
 chat.txt
+chat2.txt
 .venv/
 .DS_Store
